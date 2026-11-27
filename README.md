@@ -1,7 +1,8 @@
 # Fairy Ring — revision 377 progress
 
-The public development board and contributor accuracy-gap index live at [fairy-ring.github.io](https://fairy-ring.github.io/):
+The public beta server, development board, and contributor accuracy-gap index:
 
+- [Public Beta — World 1 (`www.fairyring.rs`)](https://www.fairyring.rs/) — Discord sign-in, pure 377 client, and `rs2b0t` (r377)
 - [Development progress board](https://fairy-ring.github.io/) (`index.html`)
 - [Open Accuracy Gaps index](https://fairy-ring.github.io/gaps.html) (`gaps.html` / `gaps.json`)
 
